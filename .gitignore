@@ -1,0 +1,12 @@
+# Raw and derived data must never be committed (Pecan Street licence)
+*.csv
+*.csv.gz
+*.parquet
+*.pkl
+*.npy
+runs/
+runs_e100/
+# Python / notebooks
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store

@@ -1,0 +1,5 @@
+# Versions are minimums; the notebook was run on Google Colab (Python 3, T4 GPU).
+numpy
+pandas
+matplotlib
+tensorflow>=2.15
