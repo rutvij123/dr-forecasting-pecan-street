@@ -1,9 +1,9 @@
 # Demand-response forecasting on a year of Pecan Street data
 
 LSTM and GRU forecasting of next-day community electricity load, and a demand-response (DR) simulation
-built on those forecasts. It is a rebuild of an IIT Guwahati BTP (phase II, Jan to Apr 2021) on the full
+built on those forecasts. It is a build of an IIT Guwahati BTP (phase II, Jan to Apr 2021) on the full
 real [Pecan Street Dataport](https://www.pecanstreet.org/dataport/) 1-minute data: **25 Austin homes, all
-of 2018, 13.1 million rows** (the original used 7 homes and one month).
+of 2018, 13.1 million rows** 
 
 ![Pipeline](docs/figures/pipeline.png)
 
